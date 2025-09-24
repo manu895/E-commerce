@@ -37,7 +37,7 @@ export default function App() {
     return (
         <>
             {!isAuthPage && (
-                <Navbar bg="dark" data-bs-theme="dark" expand="md">
+                <Navbar bg="dark" data-bs-theme="dark" expand="md" style={{zIndex:999}}>
                     <Container>
                         <Link to="/" className="navbar-brand">Manuzon-shopp</Link>
 
